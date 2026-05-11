@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "nama": "Tenda",
+    "harga": 45000,
+    "kategori": "Tenda",
+    "gambar": "../images/tenda.jpg",
+    "deskripsi": "Tenda double layer kapasitas 4 orang, tahan hujan."
+  },
+  {
+    "id": "2",
+    "nama": "Carrier 60L",
+    "harga": 30000,
+    "kategori": "Tas",
+    "gambar": "../images/carrier 60L.jpg",
+    "deskripsi": "Tas gunung kapasitas besar dengan backsystem nyaman."
+  },
+  {
+    "id": "3",
+    "nama": "Sleeping Bag Polar",
+    "harga": 15000,
+    "kategori": "Tidur",
+    "gambar": "../images/sleeping bag.jpg",
+    "deskripsi": "Sleeping bag hangat untuk suhu ekstrim."
+  },
+  {
+    "id": "4",
+    "nama": "Kompor Portable",
+    "harga": 10000,
+    "kategori": "Masak",
+    "gambar": "../images/kompor portabel.jpg",
+    "deskripsi": "Kompor ringkas untuk memasak di gunung."
+  },
+  {
+    "id": "5",
+    "nama": "Headlamp LED",
+    "harga": 5000,
+    "kategori": "Penerangan",
+    "gambar": "../images/headlamp.jpg",
+    "deskripsi": "Senter kepala sangat terang untuk pendakian malam."
+  },
+  {
+    "id": "6",
+    "nama": "Matras Camping",
+    "harga": 5000,
+    "kategori": "Tidur",
+    "gambar": "../images/matras.jpg",
+    "deskripsi": "Alas tidur busa yang ringan dan empuk."
+  }
+]
